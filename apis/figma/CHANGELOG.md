@@ -1,5 +1,11 @@
 # @zemd/figma-rest-api
 
+## 3.0.23
+
+### Patch Changes
+
+- af757cc: Update dependencies
+
 ## 3.0.22
 
 ### Patch Changes
