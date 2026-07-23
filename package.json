@@ -16,17 +16,17 @@
     "lint-publint": "pnpm --filter \"./packages/*\" --filter \"./apis/*\" --no-bail run lint-publint"
   },
   "devDependencies": {
-    "@changesets/cli": "2.31.0",
-    "@zemd/eslint-ts": "3.0.3",
+    "@changesets/cli": "2.31.1",
+    "@zemd/eslint-ts": "3.1.1",
     "@zemd/tsconfig": "catalog:",
     "eslint": "10.7.0",
     "husky": "9.1.7",
-    "prettier": "3.9.5",
+    "prettier": "3.9.6",
     "publint": "0.3.21",
-    "turbo": "2.10.4"
+    "turbo": "2.10.6"
   },
   "engines": {
     "node": ">=22"
   },
-  "packageManager": "pnpm@11.0.9+sha512.34ce82e6780233cf9cad8685029a8f81d2e06196c5a9bad98879f7424940c6817c4e4524fb7d38b8553ceed48b9758b8ebaf1abd3600c232c4c8cf7366086f38"
+  "packageManager": "pnpm@11.17.0+sha512.cca3cea332ad254bb84145f966d19f4879615210346fc92c79a047f23a0d7b3cca3c3792f0076ba1f1831d277efbcf0a9119b31a9a60eca7fb3d6231f331ef72"
 }

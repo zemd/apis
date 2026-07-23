@@ -10,6 +10,8 @@ import type {
   DeleteWebhookResponse,
   GetActivityLogsQueryParams,
   GetActivityLogsResponse,
+  GetAiUsageDailyQueryParams,
+  GetAiUsageDailyResponse,
   GetCommentReactionsPathParams,
   GetCommentReactionsQueryParams,
   GetCommentReactionsResponse,
@@ -74,6 +76,8 @@ import type {
   GetProjectFilesPathParams,
   GetProjectFilesQueryParams,
   GetProjectFilesResponse,
+  GetProjectMetaPathParams,
+  GetProjectMetaResponse,
   GetPublishedVariablesPathParams,
   GetPublishedVariablesResponse,
   GetStylePathParams,
@@ -282,6 +286,9 @@ export const figma = (initialTransformers: TFetchTransformer[]) => {
         },
       },
       projects: {
+        getProjectMeta: async (projectId: GetProjectMetaPathParams["project_id"]) => {
+          return endpoint<GetProjectMetaResponse>(`/v1/projects/${projectId}/meta`, [method("GET")]);
+        },
         getProjectFiles: async (
           projectId: GetProjectFilesPathParams["project_id"],
           options?: GetProjectFilesQueryParams,
@@ -325,6 +332,11 @@ export const figma = (initialTransformers: TFetchTransformer[]) => {
       developer_logs: {
         getDeveloperLogs: async (obj: GetDeveloperLogsRequestBody) => {
           return endpoint<PostDeveloperLogsResponse>(`/v1/developer_logs`, [method("POST"), body(JSON.stringify(obj))]);
+        },
+      },
+      ai_usage: {
+        getAiUsageDaily: async (options: GetAiUsageDailyQueryParams) => {
+          return endpoint<GetAiUsageDailyResponse>(`/v1/ai_usage/daily`, [method("GET"), query(options)]);
         },
       },
       payments: {
