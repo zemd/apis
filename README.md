@@ -1,3 +1,11 @@
+
+# APIS & Integrations
+
+> [!CAUTION]
+> The code has been moved to https://github.com/zemd/js
+
+---
+
 # Easy to use fetch-based http client
 
 This repository contains a collection of libs that help to work with different APIs and implementations of api clients.
